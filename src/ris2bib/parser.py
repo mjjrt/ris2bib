@@ -15,7 +15,6 @@ class Parser:
             left, rest = line.split("  - ")
             # handle entry start and end
             if left == "TY":
-                print("New Entry")
                 newentry_started = True
 
                 try:
@@ -37,23 +36,34 @@ class Parser:
                 if not hasattr(entry, "Author") or not entry.Author:
                     entry.Author = []
                 entry.Author.append(rest)
-            if left == "PY":
+            if left in ["ET"]:
+                entry.Edition = int(rest)
+            if left in ["PY", "Y1"]:
                 entry.PublicationYear = int(rest)
             if left in ["TI", "T1"]:
                 entry.Title = rest
-            if left == "T2":
+            if left in ["T2", "JO"]:
                 entry.SecondaryTitle = rest
             if left in ["SP", "EP"]:
                 if not hasattr(entry, "Pages") or not entry.Pages:
                     entry.Pages = []
                 entry.Pages.append(int(rest))
-            if left in ["JO"]:
-                entry.SecondaryTitle = rest
             if left in ["IS", "M1"]:
                 entry.Number = int(rest)
-
             if left == "VL":
                 entry.Volume = int(rest)
+            if left in ["DI", "DO", "DOI"]:
+                entry.DOI = rest
+            if left in ["SN"]:
+                entry.Identifier = rest
+            if left in ["PB"]:
+                entry.Publisher = rest
+            if left in ["K1", "KW"]:
+                entry.Keywords = rest
+            if left in ["CY"]:
+                entry.City = rest
+            if left in ["AB", "N2"]:
+                entry.Abstract = rest
 
     def getEntries(self):
         return self.entries

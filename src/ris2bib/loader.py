@@ -33,12 +33,11 @@ class Loader:
             print(f"File {self.file} not found")
             return
 
-        with open(self.file, "r") as f:
+        with open(self.file, "r+", encoding="utf-8") as f:
             self.lines = f.readlines()
         self.file_read = True
 
     def _strip_newline(self):
         if self.file_read is False:
             self._load()
-        for index, line in enumerate(self.lines):
-            self.lines[index] = line.strip("\n")
+        self.lines = [line.rstrip("\r\n") for line in self.lines if line.strip()]

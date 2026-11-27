@@ -6,6 +6,8 @@ This repository contains a program meant to convert RIS files to the BIBTEX form
 
 **BE PATIENT**
 
+This is mostly hand-coded, with no LLM involved (except for debugging, let's be honest). Thus, this will take a bit longer.
+
 ## Installation
 
 This program uses `uv` for dependency management. It can be obtained from the `uv` site: https://docs.astral.sh/uv/.
@@ -19,4 +21,10 @@ uv run src/main.py
 
 # or if building executable
 uv build
+```
+
+## Use
+
+```
+uv run src/main.py -i tests/test.ris -v -o out.bib
 ```

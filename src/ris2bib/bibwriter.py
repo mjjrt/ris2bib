@@ -20,3 +20,4 @@ class BibWriter:
             for entry in entries:
                 bibtex = entry.to_bibtex()
                 f.writelines(bibtex)
+                f.write("\n\n")

@@ -18,3 +18,38 @@ SP  - 230
 EP  - 265
 Y1  - 1937
 ER  - 
+TY  - BOOK
+AU  - Handke, Jürgen
+AU  - Franke, Peter
+TI  - The Virtual Linguistics Campus: Strategies and Concepts for Successful E-Learning
+PY  - 2006
+CY  - Münster
+PB  - Waxmann
+KW  - E-Learning
+ER  - 
+
+
+TY  - JOUR
+AU  - Doe, Jane
+AU  - Smith, John
+PY  - 2025
+TI  - Sample Journal Article for Testing RIS Imports
+JO  - Journal of Bibliographic Standards
+VL  - 14
+IS  - 2
+SP  - 101
+EP  - 115
+DO  - 10.1000/test.ris.2025.001
+AB  - This is a sample abstract used to verify that multi-line fields, author lists, and metadata tags parse correctly during import.
+KW  - Test Data
+KW  - Citation Management
+ER  - 
+
+TY  - BOOK
+AU  - Mustermann, Max
+PY  - 2024
+TI  - A Complete Guide to Reference Formats
+PB  - Academic Test Press
+CY  - Münster
+SN  - 978-3-16-148410-0
+ER  - 
