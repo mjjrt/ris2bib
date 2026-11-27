@@ -26,12 +26,8 @@ class Loader:
         return self.lines
 
     def _load(self):
-        try:
-            os.path.exists(self.file)
-
-        except FileNotFoundError:
-            print(f"File {self.file} not found")
-            return
+        if not os.path.exists(self.file):
+            raise FileNotFoundError(f"File {self.file} not found")
 
         with open(self.file, "r+", encoding="utf-8") as f:
             self.lines = f.readlines()
