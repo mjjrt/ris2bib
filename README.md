@@ -19,9 +19,13 @@ cd ris2bib
 uv sync
 uv run src/main.py
 
-# or if building executable
-uv build
+# or build a standalone executable
+uv run --with pyinstaller pyinstaller ris2bib.spec
 ```
+
+PyInstaller creates a standalone executable in `dist/ris2bib.exe` on Windows
+(`dist/ris2bib` on macOS and Linux). The executable targets the operating
+system and architecture used for the build.
 
 ## Use
 

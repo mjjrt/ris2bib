@@ -1,10 +1,9 @@
+import sys
+import argparse
+
 from ris2bib.loader import Loader
 from ris2bib.parser import Parser
 from ris2bib.bibwriter import BibWriter
-
-from ris2bib.util import RIS_FieldToReference
-
-import argparse
 
 
 def main(args):
@@ -37,5 +36,5 @@ if __name__ == "__main__":
 
     if args.input_file is None:
         print(f"Usage: ris2bib -i <input_file> -o <output_file>")
-        exit(-1)
+        sys.exit(-1)
     main(args)

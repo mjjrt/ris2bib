@@ -4,13 +4,17 @@ version = "0.1.0"
 description = "Add your description here"
 readme = "README.md"
 requires-python = ">=3.13"
-dependencies = []
+
+# [build-system]
+# requires = ["hatchling", "pyinstaller"]
+# build-backend = "build_backend"
+# backend-path = ["."]
 
 [dependency-groups]
-dev = [
-    "coverage>=7.17.5",
-    "pytest>=9.2.0",
-]
+dev = ["coverage>=7.17.5", "pytest>=9.2.0"]
 
 [tool.pytest.ini_options]
 pythonpath = ["src"]
+
+# [project.scripts]
+# main = "main"
