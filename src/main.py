@@ -35,4 +35,7 @@ if __name__ == "__main__":
     parser.add_argument("-o", "--out_file", help="Output file path")
     args = parser.parse_args()
 
+    if args.input_file is None:
+        print(f"Usage: ris2bib -i <input_file> -o <output_file>")
+        exit(-1)
     main(args)
